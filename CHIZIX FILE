@@ -1,0 +1,489 @@
+chizix-website
+
+:root{
+--white:#ffffff;
+--purple:#5b21b6;
+--black:#111111;
+--red:#dc2626;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:var(--white);
+color:var(--black);
+line-height:1.6;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#fff;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-circle{
+width:70px;
+height:70px;
+border-radius:50%;
+background:var(--purple);
+color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:'Orbitron',sans-serif;
+font-size:20px;
+font-weight:700;
+}
+
+.logo-text{
+font-family:'Orbitron';
+font-size:16px;
+color:var(--purple);
+}
+
+nav a{
+margin-left:18px;
+text-decoration:none;
+color:var(--black);
+font-weight:600;
+}
+
+nav a:hover{
+color:var(--red);
+}
+
+.hero{
+padding:100px 8%;
+text-align:center;
+}
+
+.hero h1{
+font-family:'Orbitron';
+font-size:52px;
+color:var(--purple);
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:850px;
+margin:auto;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 28px;
+background:var(--purple);
+color:#fff;
+text-decoration:none;
+border-radius:10px;
+font-weight:600;
+}
+
+.btn:hover{
+background:var(--red);
+}
+
+section{
+padding:70px 8%;
+}
+
+h2{
+font-family:'Orbitron';
+color:var(--purple);
+margin-bottom:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.card{
+padding:25px;
+border-radius:14px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+background:#fff;
+}
+
+.card ul{
+padding-left:18px;
+margin-top:12px;
+}
+
+footer{
+margin-top:40px;
+background:var(--purple);
+color:#fff;
+text-align:center;
+padding:25px;
+}
+
+.contact-icons{
+font-size:36px;
+margin-top:20px;
+}
+
+.contact-icons a{
+margin:0 15px;
+text-decoration:none;
+color:var(--purple);
+}
+
+.contact-icons a:hover{
+color:var(--red);
+}
+
+@media(max-width:768px){
+header{
+flex-direction:column;
+gap:20px;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+<!DOCTYPE html>
+<html>
+<head>
+<title>CHIZIX ORBIT TECHNOLOGIES LTD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<div class="logo-circle">COTL</div>
+<div class="logo-text">
+CHIZIX ORBIT TECHNOLOGIES LTD
+</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="training.html">Training</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>BEYOND LIMITS</h1>
+
+<p>
+Smart digital solutions for growing businesses, entrepreneurs and learners.
+Branding, websites, digital training and business support—designed to move your ideas forward.
+</p>
+
+<a class="btn"
+href="https://wa.me/2347038234862?text=Welcome+to+Chizix+Orbit+Technologies+LTD.+Please%2C+how+may+we+help+you%3F">
+Chat on WhatsApp
+</a>
+
+</section>
+
+<footer>
+© 2026 CHIZIX ORBIT TECHNOLOGIES LTD
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<div class="logo-circle">COTL</div>
+<div class="logo-text">CHIZIX ORBIT TECHNOLOGIES LTD</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="training.html">Training</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Brand & Design</h3>
+
+<ul>
+<li>Logo Design</li>
+<li>Business Cards</li>
+<li>ID Cards</li>
+<li>Calendars</li>
+<li>Flyers</li>
+<li>Social Media Graphics</li>
+<li>KDP Book Covers</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Websites & WhatsApp Business</h3>
+
+<ul>
+<li>Business websites</li>
+<li>Landing pages</li>
+<li>WhatsApp setup</li>
+<li>Order links</li>
+<li>Online catalog</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Admin Support</h3>
+
+<ul>
+<li>Proposal Writing</li>
+<li>Grant Writing</li>
+<li>Business Research</li>
+<li>Data Entry</li>
+<li>Data Analysis</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+CHIZIX ORBIT TECHNOLOGIES LTD
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Training</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<div class="logo-circle">COTL</div>
+<div class="logo-text">CHIZIX ORBIT TECHNOLOGIES LTD</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="training.html">Training</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section>
+
+<h2>Training</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>KDP Publishing Training</h3>
+
+<ul>
+<li>Writing books</li>
+<li>Publishing on Amazon</li>
+<li>KDP design</li>
+<li>Earning online</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Digital Skills</h3>
+
+<ul>
+<li>Word</li>
+<li>Google Docs</li>
+<li>Email Writing</li>
+<li>Excel</li>
+<li>Google Sheets</li>
+<li>WhatsApp Business Basics</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+CHIZIX ORBIT TECHNOLOGIES LTD
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>About</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<div class="logo-circle">COTL</div>
+<div class="logo-text">CHIZIX ORBIT TECHNOLOGIES LTD</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="training.html">Training</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section>
+
+<h2>About Us</h2>
+
+<p>
+
+At CHIZIX ORBIT TECHNOLOGIES LTD, we help businesses look professional,
+work smarter and grow online.
+
+We combine branding, training, technology and business support
+to help entrepreneurs go beyond limits.
+
+</p>
+
+</section>
+
+<footer>
+BEYOND LIMITS
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<div class="logo-circle">COTL</div>
+<div class="logo-text">CHIZIX ORBIT TECHNOLOGIES LTD</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="training.html">Training</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section>
+
+<h2>Contact Us</h2>
+
+<p>Email: chizoba@chizixtech.com.ng</p>
+
+<div class="contact-icons">
+
+<a href="mailto:chizoba@chizixtech.com.ng">📧</a>
+
+<a href="https://wa.me/2348082830468?text=Welcome+to+Chizix+Orbit+Technologies+LTD.+Please%2C+how+may+we+help+you%3F">
+💬
+</a>
+
+</div>
+
+</section>
+
+<footer>
+CHIZIX ORBIT TECHNOLOGIES LTD
+</footer>
+
+</body>
+</html>
+
+
+Use GitHub Pages to host a static website directly from a repository on GitHub.
+1.	Create a repository named:
+o	\<owner\>.github.io for a user or organization site, or
+o	a normal repository for a project site.
+2.	Add your site files (HTML, CSS, JavaScript) to the repository.
+3.	Go to the repository Settings.
+4.	In the sidebar, click Pages.
+5.	Under Build and deployment, set Source to Deploy from a branch.
+6.	Choose the branch and folder to publish from.
+7.	Save the settings.
+8.	Visit the published URL:
+o	https://<owner>.github.io
+o	or https://<owner>.github.io/<repositoryname>
